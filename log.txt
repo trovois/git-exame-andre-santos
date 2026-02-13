@@ -1,0 +1,5 @@
+git clone - Comando usado para copiar um repositório remoto para o computador.
+
+git add - Adiciona ficheiros ao staging area para serem preparados para commit.
+
+git commit - Guarda as alterações no histórico do repositório com uma mensagem.
